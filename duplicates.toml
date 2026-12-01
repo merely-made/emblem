@@ -1,0 +1,28 @@
+# The watch list: duplicated crates outside the convergence set, and each holder of an
+# older copy with its class. Written by `house duplicates` (eidetic, crates/house);
+# the weekly sweep rewrites it and no hook reads it. Eidetic's convergence plan D4.
+
+[[duplicate]]
+crate = "hashbrown"
+copies = ["0.16.1 from crates.io", "0.17.1 from crates.io"]
+holders = [
+  { holds = "0.16.1", holder = "gpu-allocator 0.28.0", class = "latest" },
+]
+
+[[duplicate]]
+crate = "miniz_oxide"
+copies = ["0.8.9 from crates.io", "0.9.1 from crates.io"]
+holders = [
+  { holds = "0.8.9", holder = "png 0.18.1", class = "latest" },
+]
+
+[[duplicate]]
+crate = "syn"
+copies = ["2.0.119 from crates.io", "3.0.10 from crates.io"]
+holders = [
+  { holds = "2.0.119", holder = "phf_macros 0.14.0", class = "latest" },
+  { holds = "2.0.119", holder = "tracing-attributes 0.1.31", class = "latest" },
+  { holds = "2.0.119", holder = "windows-implement 0.60.2", class = "still needs it", newer = "0.101.0" },
+  { holds = "2.0.119", holder = "windows-interface 0.59.3", class = "still needs it", newer = "0.101.0" },
+  { holds = "2.0.119", holder = "zerocopy-derive 0.8.63", class = "still needs it", newer = "0.8.66" },
+]
